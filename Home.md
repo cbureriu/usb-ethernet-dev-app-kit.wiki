@@ -2,11 +2,11 @@ Welcome to the USB+Ethernet Dev/App Kit wiki!
 
 ![v1](https://github.com/cbureriu/usb-ethernet-dev-app-kit/blob/master/images/v1.png)
 
-#About
+# About
 
-The USB+Ethernet Dev/App is a kit with unique set of hardware features and extensive programming software support including the Arduino platform. The kit provides simple access to a powerful 32-bit ARM microcontroller running at 72MHz with 128MB of programming space, significantly more than most Arduino boards out there. Integrated USB and Ethernet connectivity in a small form factor open many possibilities for automation, web servers, IoT. Hardwired network protocols enable complex network communication with just a few lines of code.
+The USB+Ethernet Dev/App is a kit with a unique set of hardware features and extensive programming software support including the Arduino platform. The kit provides simple access to a powerful 32-bit ARM microcontroller running at 72MHz with 128MB of programming space, significantly more than most Arduino boards out there. Integrated USB and Ethernet connectivity in a small form factor open many possibilities for automation, web servers, IoT. Hardwired network protocols enable complex network communication with just a few lines of code.
 
-#Hardware
+# Hardware
 
 High-performance 32-bit ARM®Cortex®-M3 Microcontroller STM32F103
 72MHz Clock
@@ -18,7 +18,7 @@ Hardwired TCP, UDP, ICMP, ARP, IGMP Network Protocols
 Wide Dual Power Supply: USB or External 3V-24V
 ST-LINK/V2 In-circuit Debugger/Programming Port
 
-#Software
+# Software
 
 Arduino IDE
 Keil uVision IDE
