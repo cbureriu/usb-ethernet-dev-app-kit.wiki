@@ -8,18 +8,18 @@ The USB+Ethernet Dev/App is a kit with a unique set of hardware features and ext
 
 # Hardware
 
-High-performance 32-bit ARM®Cortex®-M3 Microcontroller STM32F103
-72MHz Clock
-128KB Flash Memory
-32 GPIO ports
-USB 2.0
-Ethernet 10/100Mbit
-Hardwired TCP, UDP, ICMP, ARP, IGMP Network Protocols
-Wide Dual Power Supply: USB or External 3V-24V
-ST-LINK/V2 In-circuit Debugger/Programming Port
+* High-performance 32-bit ARM®Cortex®-M3 Microcontroller STM32F103
+* 72MHz Clock
+* 128KB Flash Memory
+* 32 GPIO ports
+* USB 2.0
+* Ethernet 10/100Mbit
+* Hardwired TCP, UDP, ICMP, ARP, IGMP Network Protocols
+* Wide Dual Power Supply: USB or External 3V-24V
+* ST-LINK/V2 In-circuit Debugger/Programming Port
 
 # Software
 
-Arduino IDE
-Keil uVision IDE
-STM32 CubeMX
+* Arduino IDE
+* Keil uVision IDE
+* STM32 CubeMX
