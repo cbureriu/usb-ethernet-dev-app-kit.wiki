@@ -23,3 +23,7 @@ The USB+Ethernet Dev/App is a kit with a unique set of hardware features and ext
 * Arduino IDE
 * Keil uVision IDE
 * STM32 CubeMX
+
+# License
+
+The library is licensed under a Creative Commons Attribution-ShareAlike 3.0 License. Code examples are released into the public domain.
