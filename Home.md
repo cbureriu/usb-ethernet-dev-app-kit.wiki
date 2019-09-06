@@ -26,4 +26,5 @@ The USB+Ethernet Dev/App is a kit with a unique set of hardware features and ext
 
 # License
 
-The library is licensed under a Creative Commons Attribution-ShareAlike 3.0 License. Code examples are released into the public domain.
+The library and code examples are licensed under a [Creative Commons Attribution-ShareAlike 3.0](https://creativecommons.org/licenses/by-sa/3.0/) license.
+
